@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Category;
+use App\Models\Note;
 use Illuminate\Http\Request;
 
 class NotesController extends Controller
@@ -11,6 +13,8 @@ class NotesController extends Controller
      */
     public function index()
     {
+        // fetching categories
+        Category::get();
         return view('home');
     }
 
