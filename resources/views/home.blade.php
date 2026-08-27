@@ -3,41 +3,56 @@
 @section('main-section')
 
 <section class="header">
-    <div class="bg-primary p-5 text-white" style="border-radius: 20px 20px 0 0; display:flex; justify-content:space-between">
-        <h1>Notes</h1>
-        <div class="" style="display:flex">
-            <form action="" method="post">
-                <div class="input-group">
-                <input type="text" id="search-note" placeholder="Search note" class="form-control">
-                <input type="submit" value="Serach" class="btn btn-secondary">
-                </div>
-            </form>
+    <div class="bg-primary text-white p-4 rounded-top">
 
-            <a href="" class="btn btn-warning ms-2">+ New Note</a>
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+
+            {{-- Page title --}}
+            <h1 class="h3 mb-0">Notes</h1>
+
+            {{-- Actions --}}
+            <div class="d-flex flex-column flex-sm-row gap-2">
+
+                {{-- Search --}}
+                <form action="" method="GET">
+                    <div class="input-group">
+                        <input
+                            type="search"
+                            name="search"
+                            id="search-note"
+                            class="form-control"
+                            placeholder="Search notes"
+                        >
+
+                        <button type="submit" class="btn btn-secondary">
+                            Search
+                        </button>
+                    </div>
+                </form>
+
+                {{-- New Note --}}
+                <a href="" class="btn btn-warning">
+                    + New Note
+                </a>
+
+            </div>
+
         </div>
+
     </div>
 </section>
 
+<div class="d-flex justify-content-between" style='align-items: baseline;'>
+<p class="p-3"><b>Categories</b></p>
 
-
-
-
-<h2>Categories</h2>
-<hr>
-<ul>
-    <li>All Notes (25)</li>
-    <li>Favorites (5)</li>
-    <li>Pinned (3)</li>
-    <li>Archived (4)</li>
-</ul>
-
-<ul>
-    <li>Work</li>
-    <li>Personal</li>
-    <li>Learning</li>
-    <li>Projects</li>
-</ul>
-
+<select class="form-select mx-2" aria-label="Default select example">
+  <option disabled selected>Select Category</option>
+  <option value="1">Work</option>
+  <option value="2">Personal</option>
+  <option value="3">Learning</option>
+  <option value="3">Projects</option>
+</select>
+</div>
 <hr>
 
 <table class="table table-striped">
