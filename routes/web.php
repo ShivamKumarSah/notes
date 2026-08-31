@@ -1,9 +1,9 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
-use App\Http\Controllers\NotesController;
+use App\Http\Controllers\ProductController;
 use Illuminate\Support\Facades\Route;
 
-Route::resource('/notes', NotesController::class);
+Route::resource('/product', ProductController::class);
 
 require __DIR__.'/auth.php';
