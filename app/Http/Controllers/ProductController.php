@@ -12,8 +12,8 @@ class ProductController extends Controller
      */
     public function index()
     {
-        $product=Product::latest()->get();
-        return view('product.index', compact('product'));
+        $products=Product::latest()->get();
+        return view('product.index', compact('products'));
     }
 
     /**
